@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Coast FIRE Clock Privacy Policy</title>
+<meta name="description" content="Privacy policy for Coast FIRE Clock for Android by RWSoftware. Offline calculator, no accounts, analytics, ads or tracking.">
+<style>
+  :root {
+    --bg: #F3F7F6; --card: #FFFFFF; --text: #16211F; --muted: #4E5F5C; --line: #D3DDDB;
+    --tide: #0F5C5A; --tide-bright: #16807B; --sand: #E9A23B; --sand-soft: #FCEBD0; --code: #E7EFED;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0E1514; --card: #16211F; --text: #E6EFED; --muted: #A9BBB8; --line: #2F4643;
+      --tide: #7FD3CB; --tide-bright: #7FD3CB; --sand: #F6C46F; --sand-soft: #3A2E17; --code: #1F2E2B;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  header {
+    background: linear-gradient(135deg, #16807B, #0F5C5A 55%, #083D3C); color: #FFFFFF;
+    padding: 40px 20px 36px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.2; }
+  header p { margin: 0; color: #CFE9E6; }
+  .badge {
+    display: inline-block; margin-bottom: 14px; padding: 4px 12px; border-radius: 999px;
+    background: #F6C46F; color: #2B1D05; font-weight: 600; font-size: 0.85rem;
+  }
+  main { padding: 24px 20px 48px; }
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 20px 22px; margin: 0 0 16px;
+  }
+  h2 { margin: 0 0 10px; font-size: 1.2rem; color: var(--tide); }
+  p, li { color: var(--text); }
+  ul { padding-left: 1.2em; margin: 0.4em 0; }
+  li { margin: 0.25em 0; }
+  code { background: var(--code); padding: 1px 6px; border-radius: 6px; font-size: 0.92em; word-break: break-word; }
+  a { color: var(--tide-bright); }
+  .summary { border-left: 5px solid var(--sand); background: var(--sand-soft); }
+  .table { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-top: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; border-top: none; }
+  footer { color: var(--muted); font-size: 0.9rem; text-align: center; padding: 0 20px 32px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="badge">Coast FIRE Clock for Android</span>
+    <h1>Privacy Policy</h1>
+    <p>Last updated: 11 December 2026. Applies to Coast FIRE Clock for Android, published by RWSoftware.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="summary">
+    <h2>Summary</h2>
+    <p>Coast FIRE Clock is an offline calculator. Your numbers and saved plans stay on your device. The app has no accounts, analytics, ads or tracking. The only outside service it uses is Google Play Billing, and only for the optional one-time Pro purchase.</p>
+  </section>
+
+  <section>
+    <h2>What the app stores, and where</h2>
+    <ul>
+      <li>The numbers you type (age, net worth, monthly contribution, expected return, retirement age, target), your currency, your life event settings (Forever Home and Kids) and your saved plans (Pro).</li>
+      <li>Whether Pro is unlocked, cached so Pro keeps working offline.</li>
+      <li>All of this is saved only in the app's private storage on your device. It is excluded from Android cloud backup and device-to-device transfer. RWSoftware never receives it.</li>
+      <li>Uninstalling the app, or clearing its storage in Android settings, deletes it.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What the app does not do</h2>
+    <ul>
+      <li>No accounts or sign-in.</li>
+      <li>No analytics, advertising, tracking, profiling or crash reporting by RWSoftware.</li>
+      <li>No access to contacts, location, files, camera, microphone or any other personal data.</li>
+      <li>Your financial inputs are never sent anywhere by the app.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Google Play Billing (optional Pro purchase)</h2>
+    <p>Pro is a one-time, non-consumable purchase (product <code>coast_fire_pro_unlock</code>) made through Google Play. When the app starts, and when you tap Buy or Restore purchase, the Google Play Billing Library talks to the Google Play Store app on your device to read the price and check whether you own Pro. Payment details are handled entirely by Google; RWSoftware never sees them. Google's handling of purchase data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    <p>Because of the Google Play Billing Library, the app's manifest includes exactly these permissions:</p>
+    <div class="table">
+      <table>
+        <thead><tr><th>Permission</th><th>Why it is there</th></tr></thead>
+        <tbody>
+          <tr><td><code>com.android.vending.BILLING</code></td><td>Lets the app ask Google Play to sell, confirm and restore the Pro purchase.</td></tr>
+          <tr><td><code>android.permission.INTERNET</code></td><td>Added by Google's billing library dependency (Google datatransport). The app's own code makes no network requests.</td></tr>
+          <tr><td><code>android.permission.ACCESS_NETWORK_STATE</code></td><td>Added by the same Google library dependency, to check connectivity.</td></tr>
+          <tr><td><code>com.rwsoftware.coastfireclock.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td><td>Added by AndroidX Core. Internal to the app, it keeps app-only broadcasts private. Not a user permission.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The app requests no dangerous (runtime) permissions.</p>
+  </section>
+
+  <section>
+    <h2>Share summary (Pro)</h2>
+    <p>If you tap Share, the app builds a plain-text summary of your plan and hands it to Android's share sheet. Nothing is sent unless you pick an app and send it yourself.</p>
+  </section>
+
+  <section>
+    <h2>Feedback button</h2>
+    <p>The optional feedback button asks Android to open your own email app with a new message to <a href="mailto:robert.watkin.software@gmail.com">robert.watkin.software@gmail.com</a> and a subject line containing the app version. Nothing is sent unless you choose to send that email. If no email app is installed, the app shows the address so you can copy it. Any email you send is used only to reply to you and improve the app.</p>
+  </section>
+
+  <section>
+    <h2>Children</h2>
+    <p>The app is a general-audience calculator and does not knowingly collect any information from anyone, including children.</p>
+  </section>
+
+  <section>
+    <h2>Not financial advice</h2>
+    <p>Educational estimate only, not financial advice.</p>
+  </section>
+
+  <section>
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will ship with an app update and the date above will change.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p><a href="mailto:robert.watkin.software@gmail.com">robert.watkin.software@gmail.com</a></p>
+  </section>
+</main>
+<footer>Coast FIRE Clock by RWSoftware.</footer>
+</body>
+</html>
